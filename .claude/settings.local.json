@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__codex-cli__ask-codex",
+      "mcp__codex-cli__brainstorm",
+      "mcp__codex-cli__batch-codex"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
